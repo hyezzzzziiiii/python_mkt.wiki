@@ -1,2 +1,2 @@
 ## hom.e
-<a href="https://github.com/hyezzzzziiiii/python_mkt/wiki/chapter3" > 
+[qw](<a href="https://github.com/hyezzzzziiiii/python_mkt/wiki/chapter3"> )
